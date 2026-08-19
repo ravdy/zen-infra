@@ -3,7 +3,7 @@ locals {
   env     = "dev"
   region  = "us-east-1"
 }
-
+#Initialize dev env steup
 data "aws_caller_identity" "current" {}
 
 module "vpc" {

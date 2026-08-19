@@ -11,7 +11,7 @@ variable "jwt_secret" {
 }
 
 variable "github_org" {
-  description = "GitHub username or organization that owns zen-pharma-frontend and zen-pharma-backend (e.g. john-smith)"
+  description = "sem-pharma"
   type        = string
-  default     = "ravdy"
+  default     = "sem-pharma"
 }
